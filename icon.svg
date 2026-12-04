@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+  <title id="t">homebridge-radiora2</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123a6b"/>
+      <stop offset="1" stop-color="#061a36"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="256" cy="150" r="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd48a" stop-opacity=".55"/>
+      <stop offset=".45" stop-color="#ffb84d" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#ffb84d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e3e9f1"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f7fb"/>
+      <stop offset="1" stop-color="#d5deea"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000814" flood-opacity=".45"/>
+    </filter>
+  </defs>
+
+  <!-- tile -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+  <rect x="1.5" y="1.5" width="509" height="509" rx="110.5" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="3"/>
+
+  <!-- light, radiating from above the keypad -->
+  <g fill="none" stroke="#ffcf7a" stroke-linecap="round">
+    <path d="M202.4 150A70 70 0 0 1 309.6 150" stroke-width="13" stroke-opacity=".95"/>
+    <path d="M170.2 123A112 112 0 0 1 341.8 123" stroke-width="11" stroke-opacity=".55"/>
+    <path d="M138 96A154 154 0 0 1 374 96" stroke-width="9" stroke-opacity=".25"/>
+  </g>
+
+  <g transform="translate(0 16)">
+  <!-- the keypad: a slim wall plate with four scene buttons and a raise/lower rocker -->
+  <g filter="url(#shadow)">
+    <rect x="166" y="150" width="180" height="300" rx="30" fill="url(#plate)"/>
+  </g>
+  <rect x="190" y="174" width="132" height="252" rx="16" fill="#0b2a52" fill-opacity=".07"/>
+  <g fill="url(#btn)" stroke="#0b2a52" stroke-opacity=".14" stroke-width="2">
+    <rect x="198" y="182" width="116" height="30" rx="9"/>
+    <rect x="198" y="222" width="116" height="30" rx="9"/>
+    <rect x="198" y="262" width="116" height="30" rx="9"/>
+    <rect x="198" y="302" width="116" height="30" rx="9"/>
+    <rect x="198" y="374" width="54" height="44" rx="10"/>
+    <rect x="260" y="374" width="54" height="44" rx="10"/>
+  </g>
+  <!-- the active scene: lit like the keypad's LED -->
+  <rect x="198" y="182" width="116" height="30" rx="9" fill="#ffcf7a"/>
+  <g fill="#0b2a52">
+    <circle cx="214" cy="197" r="4.5" fill="#7a4a00"/>
+    <circle cx="214" cy="237" r="4.5" fill-opacity=".25"/>
+    <circle cx="214" cy="277" r="4.5" fill-opacity=".25"/>
+    <circle cx="214" cy="317" r="4.5" fill-opacity=".25"/>
+  </g>
+  <g fill="none" stroke="#0b2a52" stroke-opacity=".55" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M216 400l9-9 9 9"/>
+    <path d="M278 392l9 9 9-9"/>
+  </g>
+  <rect x="226" y="346" width="60" height="6" rx="3" fill="#0b2a52" fill-opacity=".18"/>
+  </g>
+</svg>

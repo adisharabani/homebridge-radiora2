@@ -1,4 +1,6 @@
 [![verified-by-homebridge](https://badgen.net/badge/homebridge/verified/purple)](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
+<p align="center"><img src="icon.svg" width="160" alt="homebridge-radiora2 icon"></p>
+
 # homebridge-radiora2
 Lutron RadioRA2 plugin for homebridge
 
