@@ -1,6 +1,6 @@
 {
   "name": "homebridge-radiora2",
-  "version": "1.8.0-adish",
+  "version": "1.9.0-adish",
   "description": "Homebridge Platform for Lutron RadioRa2 (fork of homebridge-radiora2 by @senorshaun)",
   "main": "index.js",
   "scripts": {

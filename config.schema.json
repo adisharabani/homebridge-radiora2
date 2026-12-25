@@ -307,6 +307,28 @@
 								"functionBody": "return (!model.lights[arrayIndices].exclude && model.lights[arrayIndices].adjustable === true);"
 							}
 						},
+						"minlevel": {
+							"title": "Minimum Dim Level",
+							"type": "number",
+							"minimum": 0,
+							"maximum": 100,
+							"required": false,
+							"description": "Lutron level for HomeKit 1%. HomeKit 1-99% is spread linearly between the minimum and maximum; 0% is off and 100% is full power. Leave both empty for no mapping.",
+							"condition": {
+								"functionBody": "return (!model.lights[arrayIndices].exclude && model.lights[arrayIndices].adjustable === true);"
+							}
+						},
+						"maxlevel": {
+							"title": "Maximum Dim Level",
+							"type": "number",
+							"minimum": 0,
+							"maximum": 100,
+							"required": false,
+							"description": "Lutron level for HomeKit 99% (100% is always full power).",
+							"condition": {
+								"functionBody": "return (!model.lights[arrayIndices].exclude && model.lights[arrayIndices].adjustable === true);"
+							}
+						},
 						"exclude": {
 							"title": "Exclude from HomeKit",
 							"type": "boolean",
@@ -1088,7 +1110,9 @@
 						"lights[].serial",
 						"lights[].model",
 						"lights[].adjustable",
-						"lights[].onvalue"
+						"lights[].onvalue",
+						"lights[].minlevel",
+						"lights[].maxlevel"
 					]
 				}
 			]
