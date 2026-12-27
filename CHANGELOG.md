@@ -1,6 +1,10 @@
 # Changelog
 All notable changes to this project should be documented in this file
 
+## [1.9.1] - 2026-12-27
+### Fixed
+ - Simulated blinds: fully open / closed always runs the motor to that end, slats included, even when the estimated position says it is already there
+
 ## [1.9.0] - 2026-12-25
 ### Added
  - Dim range for dimmable lights (minlevel / maxlevel): HomeKit 0% = off, 1-99% spread linearly over the range, 100% = full power
